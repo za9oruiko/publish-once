@@ -6,8 +6,9 @@ WORKDIR /app
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PATH=/app/.venv/bin:$PATH
 ENV PLAYWRIGHT_BROWSERS_PATH=/browsers HOME=/tmp
 COPY pyproject.toml uv.lock ./
-# The browser draws the slides.
+# The browser draws the slides. Its installer needs libatomic, which the slim image does not have.
 RUN uv sync --frozen --no-dev --no-cache \
+    && apt-get update && apt-get install -y --no-install-recommends libatomic1 \
     && playwright install --with-deps --only-shell chromium \
     && rm -rf /var/lib/apt/lists/*
 COPY settings.toml ./
