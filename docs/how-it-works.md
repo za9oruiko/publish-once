@@ -6,16 +6,15 @@ Pictures can be uploaded twice, because nobody sees a file without a post. Quest
 
 ```mermaid
 stateDiagram-v2
-    direction LR
     [*] --> draft
     draft --> approved: a person approves
     approved --> sending: written down first
     sending --> accepted: a clear yes
     sending --> approved: certainly not sent
-    sending --> unsure: no clear answer,<br/>or killed
+    sending --> unsure: no clear answer, or killed
     unsure --> accepted: it is up
     unsure --> approved: it is not there
-    unsure --> asking: the network<br/>does not say
+    unsure --> asking: the network does not say
     asking --> live: a person found it
     asking --> approved: a person did not
     accepted --> live: a stranger sees it

@@ -24,10 +24,11 @@ My first version runs in n8n and has put about 300 posts on LinkedIn since July 
 5. **Speaks up.** If a planned post is not up after 15 minutes, somebody gets a message.
 
 ```mermaid
-flowchart LR
-    P[Person approves] --> N[Write down:<br/>about to send] --> S[Send]
+%%{init: {"flowchart": {"rankSpacing": 25}}}%%
+flowchart TB
+    P[Person approves] --> N[Write down: about to send] --> S[Send]
     S -->|clear answer| L[Post is up]
-    S -->|no answer| K{Is it there?}
+    S -->|no answer| K([Is it there?])
     K -->|yes| L
     K -->|no| N
     K -->|cannot look| Q[Ask a person]
