@@ -1,0 +1,30 @@
+# Without any key, on a pretend network:  docker compose up --build lab
+# With your accounts:  copy .env.example to .env, fill it in, then  docker compose up --build app
+name: publish-once
+
+x-program: &program
+  build: .
+  init: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  healthcheck:
+    test: python -c "import httpx; httpx.get('http://127.0.0.1:8000/health').raise_for_status()"
+    interval: 5s
+    retries: 12
+
+services:
+  app:
+    <<: *program
+    env_file: [{path: .env, required: false}]
+    volumes: [data:/app/data, ./settings.toml:/app/settings.toml:ro]
+    ports: ["127.0.0.1:8000:8000"]
+    restart: unless-stopped
+
+  lab:
+    <<: *program
+    profiles: [lab]
+    command: python -m lab
+    ports: ["127.0.0.1:8000:8000", "127.0.0.1:8001:8001"]
+
+volumes:
+  data:

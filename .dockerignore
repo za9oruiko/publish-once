@@ -1,0 +1,7 @@
+*
+!pyproject.toml
+!uv.lock
+!settings.toml
+!publish_once
+!lab
+**/__pycache__

@@ -1,0 +1,279 @@
+{
+ "model": "anthropic/claude-haiku-5.5",
+ "samples": [
+  {
+   "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261223-3",
+   "title": "Renewables supplied 51% of EU’s electricity in Q3 2026",
+   "text": "In the third quarter of 2026, 50.7% of the electricity generated in the EU came from renewable energy sources, a rise of 1.1 percentage points from 49.6% in the same period of 2025.\nSolar was the leading source of renewable electricity in the EU, accounting for 44.2% of all the renewable electricity generated, up from 38.5% in the same quarter of 2025. Wind was the second-largest source with 29.9%, followed by hydro power with 10.2%. The remaining renewable electricity came from combustible renewable fuels (7.7%) and geothermal and other renewable energy sources (0.4%).\nEU countries with the highest shares of electricity produced from renewable sources in the third quarter of 2026 were Latvia (96.9%, mostly solar and hydro), Denmark (96.2%, mostly wind) and Austria (90.9%, mostly hydro).\nIn contrast, the lowest shares were recorded in Malta (13.5%), Slovakia (16.8%) and Czechia (19.5%).\nFor information on upcoming releases, visit our release calendar. If you have any queries, please visit our contact us page.",
+   "source": "Eurostat",
+   "answers": [
+    {
+     "openings": [
+      "In Latvia 96.9% of electricity came from renewables in Q3 2026. In Malta it was 13.5%.",
+      "Renewables supplied 50.7% of EU electricity in the third quarter of 2026.",
+      "Solar now leads EU renewable power, at 44.2% of the renewable total."
+     ],
+     "body": "The EU average rose from 49.6% in the third quarter of 2025. Solar's share of renewable output grew from 38.5% over the same period. Wind came second, followed by hydro. Denmark and Austria also reached very high shares, while Slovakia and Czechia stayed low.",
+     "slides": [
+      {
+       "figure": "50.7%",
+       "title": "EU renewable share rises",
+       "text": "Renewables produced 50.7% of EU electricity in Q3 2026, up from 49.6%."
+      },
+      {
+       "figure": "44.2%",
+       "title": "Solar leads renewables",
+       "text": "Solar supplied 44.2% of all renewable electricity, ahead of wind at 29.9%."
+      },
+      {
+       "figure": "13.5%",
+       "title": "Malta lowest share",
+       "text": "Malta had the lowest renewable share, while Latvia reached 96.9%."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261222-1",
+   "title": "EU spice imports up 51% over a decade",
+   "text": "In 2025, EU meals were getting spicier, as the EU imported 407 400 tonnes of spices from non-EU countries – 2.9% more than in 2024 and 51.1% more than in 2015. The main countries of origin were China (43%), Vietnam (13%) and Brazil (10%).\nThe most imported spice in 2025 was ginger with 139 000 tonnes, followed by paprika (125 900 tonnes) and pepper (64 300 tonnes). China was the main source of ginger (58%) and paprika (73%), while Vietnam supplied most pepper (64%).\nThe fourth most imported spice was turmeric (20 800 tonnes), with 72% coming from India. Next was cinnamon (17 900 tonnes), with most imports coming from Vietnam (34%) and Indonesia (32%).\nCompared with 2015, turmeric imports more than doubled (+133%), and ginger imports increased by 87%. Paprika imports rose by 57%, cinnamon by 28%, and pepper by 7%.\nThe following Combined Nomenclature (CN) product codes were used for the analysis presented in this news item:\nFor information on upcoming releases, visit our release calendar. If you have any queries, please visit our contact us page.",
+   "source": "Eurostat",
+   "answers": [
+    {
+     "openings": [
+      "EU spice imports from non-EU countries reached 407 400 tonnes in 2025, 51.1% above 2015.",
+      "Ginger led EU spice imports in 2025 at 139 000 tonnes, ahead of paprika at 125 900 tonnes.",
+      "Turmeric imports rose 133% between 2015 and 2025, more than any other spice listed."
+     ],
+     "body": "China supplied 43% of EU spice imports in 2025, followed by Vietnam at 13% and Brazil at 10%. Ginger and paprika came mostly from China, pepper mostly from Vietnam. Turmeric, the fourth most imported spice at 20 800 tonnes, came 72% from India. Growth since 2015 was strongest for turmeric.",
+     "slides": [
+      {
+       "figure": "407 400 tonnes",
+       "title": "Total spice imports",
+       "text": "The EU imported this volume from non-EU countries in 2025, up 2.9% on 2024."
+      },
+      {
+       "figure": "139 000 tonnes",
+       "title": "Ginger leads",
+       "text": "Ginger was the most imported spice in 2025, with 58% coming from China."
+      },
+      {
+       "figure": "133%",
+       "title": "Turmeric doubles",
+       "text": "Turmeric imports more than doubled compared with 2015, the largest rise listed."
+      }
+     ]
+    },
+    {
+     "openings": [
+      "EU spice imports from non-EU countries reached 407 400 tonnes in 2025, 51.1% above 2015.",
+      "Ginger led EU spice imports in 2025 at 139 000 tonnes, ahead of paprika at 125 900 tonnes.",
+      "Turmeric imports rose 133% between 2015 and 2025, more than any other spice listed."
+     ],
+     "body": "China supplied 43% of EU spice imports in 2025, followed by Vietnam at 13% and Brazil at 10%. Ginger and paprika came mostly from China, pepper mostly from Vietnam. Turmeric, the fourth most imported spice at 20 800 tonnes, came 72% from India. Growth since 2015 was strongest for turmeric.",
+     "slides": [
+      {
+       "figure": "407 400 tonnes",
+       "title": "Total spice imports",
+       "text": "The EU imported this volume from non-EU countries in 2025, up 2.9% on 2024."
+      },
+      {
+       "figure": "139 000 tonnes",
+       "title": "Ginger leads",
+       "text": "Ginger was the most imported spice in 2025, with 58% coming from China."
+      },
+      {
+       "figure": "133%",
+       "title": "Turmeric imports rise",
+       "text": "Turmeric imports rose 133% compared with 2015, the largest rise listed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261223-1",
+   "title": "Toy story: EU imported €7.6 billion in 2025",
+   "text": "The holiday season is here, and for many, toy shopping is a crucial activity on the to-do list.\nIn 2025, the EU was a net importer of toys from the rest of the world, with €7.6 billion worth of toys imported from extra-EU countries (+€0.3 billion compared with 2024), while extra-EU exports amounted to €2.7 billion (+€0.2 billion).\nChina was by far the biggest supplier of toys to the EU with 79% (worth €6.0 billion) of toy imports, ahead of Vietnam (6%, €0.5 billion) and the United Kingdom (3%, €0.2 billion).\nThe Netherlands was the largest EU importer of toys from countries outside the EU (18%), closely followed by Germany (17%), while France accounted for 13% of total imports by value.\nThe main extra-EU export destination was the United Kingdom (37%, €1.0 billion), followed by Switzerland (12%, €0.3 billion) and the United States (8%, €0.2 billion).\nData show that 3 EU countries accounted for over 60% of extra-EU exports by value. Belgium (24%) was the main exporter of toys from the EU to the rest of the world, ahead of Czechia (21%) and Germany (16%).\nFor information on upcoming releases, visit our release calendar. If you have any queries, please visit our contact us page.",
+   "source": "Eurostat",
+   "answers": [
+    {
+     "openings": [
+      "The EU imported €7.6 billion worth of toys in 2025, against €2.7 billion exported.",
+      "China supplied 79% of EU toy imports, worth €6.0 billion in 2025.",
+      "Toy imports from outside the EU were €7.6 billion in 2025, while exports were €2.7 billion."
+     ],
+     "body": "The gap is not the same everywhere. Over 60% of extra-EU exports by value came from three EU countries: Belgium at 24%, Czechia at 21% and Germany at 16%. Imports were led by China, then Vietnam at 6% and the United Kingdom at 3%. The main export destination was the United Kingdom, at 37%.",
+     "slides": [
+      {
+       "figure": "€7.6 billion",
+       "title": "Imports exceed exports",
+       "text": "The EU imported €7.6 billion of toys from outside the EU in 2025."
+      },
+      {
+       "figure": "79%",
+       "title": "China dominates supply",
+       "text": "China supplied 79% of EU toy imports, worth €6.0 billion."
+      },
+      {
+       "figure": "37%",
+       "title": "United Kingdom leads exports",
+       "text": "The United Kingdom was the main export destination, at 37% or €1.0 billion."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261221-2",
+   "title": "EU had €18 trillion GDP in 2024: where did it go?",
+   "text": "In 2024, the EU ’s gross domestic product (GDP) reached €18 trillion. Manufacturing generated the highest gross value added, at €2.6 trillion, accounting for 14% of GDP.\nThe largest share of EU’s GDP was paid to employees in the form of wages and salaries (approximately €7 trillion, or 38% of GDP), followed by business profits (€6 trillion, or 33%), employers’ social contributions (€2 trillion, or 10%) and self-employed earnings (€2 trillion, or 8%).\nSource dataset: ad-hoc extraction based on FIGARO-NAM dataset (available with EU Login)\nThe GDP distribution across institutional sectors shows that around 62% of income generated went to households, followed by non-financial corporations (22%) and government (14%).\nSource dataset: ad-hoc extraction based on FIGARO-NAM dataset (available with EU Login)\nEurostat, together with the European Commission’s Joint Research Centre (JRC), has combined these national accounts data, with their detailed breakdowns and relationships, into matrices. These matrices are designed to show how income is generated and distributed across institutional sectors, as well as used for consumption and saving, and ultimately channelled into investment. They also help analyse redistribution mechanisms across the economy through taxes, property income, social benefits and other transfers, shaping how much households, non-financial corporations and government have available to spend or save.\nThe FIGARO-NAM dataset released today is a set of multi-country national accounting matrices covering the EU, its 27 members, and its 22 main trading partners, as a time series from 2010 to 2024. It provides a consistent framework for analysing income creation, redistribution and use across countries, sectors, and over time, tracing the circular flows of income.\nFor information on upcoming releases, visit our release calendar. If you have any queries, please visit our contact us page.",
+   "source": "Eurostat",
+   "answers": [
+    {
+     "openings": [
+      "Employees received about 38% of EU GDP in 2024, business profits 33%.",
+      "Households took around 62% of the income generated in the EU in 2024.",
+      "Of the €18 trillion EU GDP in 2024, wages and salaries took the largest share."
+     ],
+     "body": "Wages and salaries, around €7 trillion, make up the largest part of the income generated. Business profits follow at €6 trillion, while employers' social contributions and self-employed earnings are each around €2 trillion. Non-financial corporations received 22% and government 14%.",
+     "slides": [
+      {
+       "figure": "38%",
+       "title": "Wages take the largest share",
+       "text": "Wages and salaries of about €7 trillion made up the largest part of EU GDP in 2024."
+      },
+      {
+       "figure": "62%",
+       "title": "Households receive most income",
+       "text": "Around 62% of income generated in the EU went to households in 2024."
+      },
+      {
+       "figure": "14%",
+       "title": "Manufacturing's share of GDP",
+       "text": "Manufacturing generated €2.6 trillion of gross value added, accounting for 14% of GDP."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261218-2",
+   "title": "EU exports of services top €1 632 billion",
+   "text": "In 2025, EU countries exported €1 632 billion worth of services to countries outside of the EU (up 2% compared with 2024) and imported €1 487 billion (+6%). This marks a continuing upward trend following the disruptions caused by the global pandemic in 2020.\nThe EU trade in services balance reached €145 billion in 2025.\nThis information comes from data on EU trade in services published by Eurostat today.\nAs in 2024, the EU’s leading trade partners for international exports of services were the United States (€363 billion; 22% of extra-EU exports) and the United Kingdom (€321 billion; 20%), ahead of Switzerland (€175 billion; 11%). The top 5 export partners also include China (except Hong Kong) (€68 billion; 4%) and Japan (€45 billion; 3%).\nSimilarly, the United States accounted for more than a third of services imported into the EU from non-EU countries (€546 billion; 37%), followed by the United Kingdom (€264 billion; 18%), Switzerland (€104 billion; 7%) and China (except Hong Kong) (€47 billion; 3%). Singapore (€43 billion; 3%) completed the top 5 import partners for services.\nFor information on upcoming releases, visit our release calendar. If you have any queries, please visit our contact us page.",
+   "source": "Eurostat",
+   "answers": [
+    {
+     "openings": [
+      "EU exports of services to non-EU countries reached €1 632 billion in 2025.",
+      "The EU services trade balance was €145 billion in 2025, with exports ahead of imports.",
+      "The United States took 22% of EU services exports to non-EU countries in 2025, more than any other partner.",
+      "In 2025 the United States supplied €546 billion of imported services, 37% of the total."
+     ],
+     "body": "EU exports of services rose 2% compared with 2024, while imports rose 6%. Both continue a trend that followed the disruptions of the global pandemic in 2020. The United States and the United Kingdom remain the leading partners on both sides, as they did in 2024.",
+     "slides": [
+      {
+       "figure": "€1 632 billion",
+       "title": "Services exports rise again",
+       "text": "EU exports of services outside the EU were up 2% on 2024."
+      },
+      {
+       "figure": "€145 billion",
+       "title": "Trade balance in surplus",
+       "text": "The EU services trade balance was positive in 2025."
+      },
+      {
+       "figure": "22%",
+       "title": "United States leads exports",
+       "text": "The United States took €363 billion of EU services exports, the largest share."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+   "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+   "text": "The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure).\nThe companies now have six months to ensure full compliance of their cloud services with the applicable DMA obligations.\nToday's decisions follow two separate investigations launched on 18 November 2025.\nDuring these investigations, the Commission had intense exchanges with the companies concerned as well as the cloud industry at large: cloud customers, alternative cloud providers, independent software vendors and other market players.\nFollowing these exchanges, on 25 June 2026, the Commission informed Amazon and Microsoft of its preliminary view that they meet the requirements to be designated as gatekeepers, in relation to their cloud computing services. Today's decisions confirm such findings, in particular that:\nAmazon and Microsoft have six months to ensure that AWS and Azure are compliant with the relevant obligations under the DMA, offering more choice and innovation opportunities to users of gatekeepers' services. The Commission will continue the ongoing dialogue with the companies to ensure the effective implementation and compliance with these obligations.",
+   "source": "European Commission",
+   "answers": [
+    {
+     "openings": [
+      "Amazon and Microsoft are the first cloud gatekeepers under the Digital Markets Act.",
+      "The Commission has designated AWS and Azure, and both companies now have six months to comply.",
+      "Two investigations opened on 18 November 2025 led to the designation of AWS and Azure."
+     ],
+     "body": "The Commission named Amazon, for Amazon Web Services, and Microsoft, for Microsoft Azure, as gatekeepers for cloud computing services. Before deciding, it consulted cloud customers, alternative providers and software vendors. Both companies must now bring their services into line with the relevant obligations within six months. The Commission will keep talking to them while this happens.",
+     "slides": [
+      {
+       "figure": "6 months",
+       "title": "Time to comply",
+       "text": "Amazon and Microsoft have six months to make AWS and Azure compliant."
+      },
+      {
+       "figure": "18 November 2025",
+       "title": "Investigations opened",
+       "text": "Two separate investigations into the cloud services began on this date."
+      },
+      {
+       "figure": "25 June 2026",
+       "title": "Preliminary view sent",
+       "text": "The Commission told both companies it saw them meeting the gatekeeper requirements."
+      }
+     ]
+    },
+    {
+     "openings": [
+      "Amazon and Microsoft are the first cloud gatekeepers under the Digital Markets Act.",
+      "The Commission has designated AWS and Azure, and both companies now have six months to comply.",
+      "Two investigations opened on 18 November 2025 led to the designation of AWS and Azure."
+     ],
+     "body": "The Commission named Amazon, for Amazon Web Services, and Microsoft, for Microsoft Azure, as gatekeepers for cloud computing services. Before deciding, it consulted cloud customers, alternative providers and software vendors. Both companies must now bring their services into line with the relevant obligations. The Commission will keep talking to them while this happens.",
+     "slides": [
+      {
+       "figure": "six months",
+       "title": "Time to comply",
+       "text": "Amazon and Microsoft have six months to make AWS and Azure compliant."
+      },
+      {
+       "figure": "18 November 2025",
+       "title": "Investigations opened",
+       "text": "Two separate investigations into the cloud services began on this date."
+      },
+      {
+       "figure": "25 June 2026",
+       "title": "Preliminary view sent",
+       "text": "The Commission told both companies it saw them meeting the gatekeeper requirements."
+      }
+     ]
+    },
+    {
+     "openings": [
+      "Amazon and Microsoft are the first cloud gatekeepers under the Digital Markets Act.",
+      "The Commission has designated AWS and Azure, and both companies now have six months to comply.",
+      "Two investigations opened on 18 November 2025 led to the designation of AWS and Azure."
+     ],
+     "body": "The Commission named Amazon, for Amazon Web Services, and Microsoft, for Microsoft Azure, as gatekeepers for cloud computing services. Before deciding, it consulted cloud customers, alternative providers and software vendors. Both companies must now bring their services into line with the relevant obligations.",
+     "slides": [
+      {
+       "figure": "six months",
+       "title": "Time to comply",
+       "text": "Amazon and Microsoft have six months to make AWS and Azure compliant."
+      },
+      {
+       "figure": "18 November 2025",
+       "title": "Investigations opened",
+       "text": "Two separate investigations into the cloud services began on this date."
+      },
+      {
+       "figure": "25 June 2026",
+       "title": "Preliminary view sent",
+       "text": "The Commission told both companies it saw them meeting the gatekeeper requirements."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

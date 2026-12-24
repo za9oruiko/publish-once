@@ -1,0 +1,33 @@
+.alert { display: grid; gap: 10px; padding: 16px 20px; border-color: var(--bad); background: var(--bad-back) }
+#problems { margin: 0; list-style: none }
+#problems:empty { display: none }
+#questions:not(:empty) + #problems { margin-top: 18px }
+[tabindex="-1"]:focus { outline: none }
+.late { color: var(--bad); font-weight: 600 }
+.draft { display: grid; gap: 22px }
+.writing > .buttons, .writing > details { display: none }
+.post { max-width: 62ch; white-space: pre-wrap; font-size: 1.0625rem }
+.proof p { margin-top: 10px; padding-left: 14px; border-left: 3px solid var(--line); color: var(--soft); font-size: 0.9375rem }
+.proof mark { background: none; color: var(--ink); font-weight: 750 }
+.proof .missing { border-color: var(--bad); color: var(--bad); font-weight: 600 }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 40px }
+.slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none }
+.slots li { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 6px; font-size: 0.9375rem }
+.slots img, .empty { width: 100%; height: auto; aspect-ratio: 4 / 5 }
+.empty { display: grid; place-items: center; border: 2px dashed var(--soft); color: var(--soft) }
+.slots button { justify-self: start; min-height: 32px; padding: 2px 10px; font-size: 0.875rem }
+details.past { padding: 12px 18px; border: 1px solid var(--line); border-radius: 4px; background: var(--card) }
+details.past + details.past { margin-top: 8px }
+.past summary { display: grid; grid-template-columns: 9.5rem 7.5rem 1fr; gap: 12px; align-items: center; cursor: pointer; list-style: none }
+.past summary::-webkit-details-marker { display: none }
+.past summary .mark { justify-self: start }
+.past summary span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+#told { position: fixed; z-index: 1; inset: auto 16px 16px; width: fit-content; margin: 0 auto; padding: 12px 20px; border: 1px solid; border-radius: 4px; background: var(--bad-back); color: var(--bad); font-weight: 600 }
+#told:empty { display: none }
+@media (max-width: 720px) {
+  .columns { grid-template-columns: 1fr }
+  .slots { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 14px 10px }
+  .past summary { grid-template-columns: 1fr auto }
+  .past summary span:last-child { grid-column: 1 / -1; white-space: normal }
+  .log li { grid-template-columns: 1fr; gap: 2px }
+}

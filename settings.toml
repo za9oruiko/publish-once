@@ -1,0 +1,14 @@
+timezone = "Europe/Vienna"
+times = [09:00:00, 18:00:00]
+network = "mastodon" # or "linkedin"
+drafts = 4           # so many wait for you at most
+
+[voice]
+language = "English"
+readers = "people who run a small company"
+tone = "dry and precise, like a colleague who has read the report"
+
+# Feeds are there to be read by programs. Both sources allow you to use their texts if you name them (CC BY 4.0).
+[feeds]
+Eurostat = "https://ec.europa.eu/eurostat/en/search?p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=atom&_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_EURNEW"
+"European Commission" = "https://digital-strategy.ec.europa.eu/en/rss.xml"

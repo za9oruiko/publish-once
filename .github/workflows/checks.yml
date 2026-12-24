@@ -1,0 +1,83 @@
+name: Checks
+'on':
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  UV: uv==0.14.0
+jobs:
+  code:
+    name: Secrets, lint, tests and the published numbers
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: No credentials in the files or the history
+        run: docker run --rm -v "$PWD:/repo:ro" "$GITLEAKS" git /repo --redact --no-banner
+        env:
+          GITLEAKS: ghcr.io/gitleaks/gitleaks:v8.30.1@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f
+      - run: pipx run "$UV" sync --frozen
+      - run: .venv/bin/ruff check . && .venv/bin/ruff format --check .
+      - run: .venv/bin/playwright install --with-deps --only-shell chromium
+      - run: .venv/bin/python -m pytest -q
+      - run: .venv/bin/python -m lab.simulate --check
+
+  sabotage:
+    name: Does a test notice when the program is broken?
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: pipx run "$UV" sync --frozen
+      - run: .venv/bin/playwright install --with-deps --only-shell chromium
+      - run: .venv/bin/python -m tests.sabotage
+
+  servers:
+    name: A real GoToSocial and a real Mastodon
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: pipx run "$UV" sync --frozen
+      - name: GoToSocial, with a checked hash
+        run: |
+          mkdir -p out/gotosocial
+          curl -sSfL "$PLACE/v0.22.6/gotosocial_0.22.6_linux_amd64.tar.gz" -o out/gotosocial.tar.gz
+          echo "$HASH  out/gotosocial.tar.gz" | sha256sum -c
+          tar -xzf out/gotosocial.tar.gz -C out/gotosocial
+          echo "GOTOSOCIAL=$PWD/out/gotosocial" >> "$GITHUB_ENV"
+        env:
+          PLACE: https://codeberg.org/superseriousbusiness/gotosocial/releases/download
+          HASH: a5a587fe04a6b24fa41409c5630a8580103a2b01f4056167fa6465a8f329c88b
+      - name: Mastodon, with one account
+        run: |
+          echo '127.0.0.1 mastodon.test' | sudo tee -a /etc/hosts
+          tests/mastodon/start.sh >> "$GITHUB_ENV"
+      # Skipped tests are green too, so the number counts.
+      - run: .venv/bin/python -m pytest tests/test_real_server.py | tee out/servers.txt && grep -q '6 passed' out/servers.txt
+
+  container:
+    name: The lab in a container, without a key
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: docker compose up --build --wait --quiet-pull lab
+      - name: A draft is approved, its answer gets lost, and it goes out once
+        run: python3 tests/container.py
+      - run: docker compose --profile lab down -v

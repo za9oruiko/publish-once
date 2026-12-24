@@ -1,0 +1,10 @@
+main.wrap { max-width: 680px }
+.trouble { display: grid; gap: 6px; font-weight: 600 }
+select {
+  width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid var(--soft); border-radius: 4px;
+  background: var(--page); color: inherit; font: inherit;
+}
+#posts { margin-top: 28px }
+.said { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 10px }
+.said time { color: var(--soft); font-variant-numeric: tabular-nums }
+#posts p { margin-bottom: 14px; white-space: pre-wrap }

@@ -1,0 +1,38 @@
+# A real Mastodon with one account, for tests/test_real_server.py. start.sh fills it and nothing in it lasts.
+name: publish-once-mastodon
+
+services:
+  db:
+    image: postgres:14-alpine@sha256:e7d9e6aac7fe3232f7661da103aebc0ce38b04105b46af5e9edd5ef6bc343f20
+    environment: {POSTGRES_HOST_AUTH_METHOD: trust}
+    healthcheck: {test: pg_isready -U postgres -h 127.0.0.1, interval: 2s, retries: 30}
+
+  redis:
+    image: redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    healthcheck: {test: redis-cli ping, interval: 2s, retries: 30}
+
+  web:
+    image: ghcr.io/mastodon/mastodon:v5.0.4@sha256:43636fa58e4a441c44ad99aa2366de73f970b01517c69f1a32f8664d9067b526
+    command: sh -c "bin/rails db:prepare && bundle exec puma -C config/puma.rb"
+    env_file: ../../out/mastodon/keys.env
+    environment:
+      LOCAL_DOMAIN: mastodon.test
+      DB_HOST: db
+      DB_USER: postgres
+      DB_NAME: mastodon
+      REDIS_HOST: redis
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: curl -sf http://localhost:3000/health
+      interval: 5s
+      retries: 60
+
+  # Mastodon answers only over HTTPS.
+  proxy:
+    image: caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    command: caddy reverse-proxy --from https://mastodon.test --to web:3000 --internal-certs
+    ports: ["127.0.0.1:443:443"]
+    depends_on:
+      web: {condition: service_healthy}

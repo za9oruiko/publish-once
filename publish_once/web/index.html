@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>publish-once · Desk</title>
+  <link rel="icon" href="/static/icon.svg">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/desk.css">
+  <script type="module" src="/static/desk.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <span class="brand"><img src="/static/icon.svg" alt="">publish-once</span>
+      <span id="summary" class="soft"></span>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="told" role="status"></p>
+    <section id="alerts" hidden><h2>Needs you</h2><div id="questions" tabindex="-1"></div><ul id="problems" class="card alert"></ul></section>
+    <section><h2>To read</h2><div id="drafts" tabindex="-1"></div></section>
+    <section><h2>Next</h2><ul id="plan" class="slots" tabindex="-1"></ul></section>
+    <section><h2>What happened</h2><div id="past" tabindex="-1"></div></section>
+  </main>
+</body>
+</html>

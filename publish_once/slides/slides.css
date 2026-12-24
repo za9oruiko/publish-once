@@ -1,0 +1,52 @@
+/* Every slide is a postage stamp: one figure, one thought, and a postmark that names the source. */
+@font-face {
+  font-family: Archivo; src: url(../web/archivo-latin.woff2);
+  font-weight: 100 900; font-stretch: 62% 125%;
+}
+@font-face {
+  font-family: Archivo; src: url(../web/archivo-latin-ext.woff2);
+  font-weight: 100 900; font-stretch: 62% 125%;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+20A0-20C0;
+}
+@page { size: 1080px 1350px; margin: 0 }
+* { box-sizing: border-box; margin: 0 }
+body { font-family: Archivo; print-color-adjust: exact; font-synthesis: none }
+
+.slide {
+  --hole: 17px;
+  --step: 48px;
+  position: relative;
+  width: 1080px;
+  height: 1350px;
+  padding: 99px 60px;
+  background: var(--desk);
+  break-after: page;
+  overflow: hidden;
+}
+.stamp { position: relative; width: 960px; height: 1152px; padding: 34px; background: #f7f2e7 }
+/* The holes are dots in the colour of the desk, half of each outside the paper. */
+.stamp::before {
+  content: "";
+  position: absolute;
+  inset: calc(var(--step) / -2);
+  background: radial-gradient(circle, var(--desk) var(--hole), transparent calc(var(--hole) + 1px)) 0 0 / var(--step) var(--step);
+}
+
+.print { position: relative; display: flex; flex-direction: column; height: 100%; padding: 52px 56px 48px; background: var(--ink); color: var(--light); overflow: hidden }
+.head { display: flex; justify-content: space-between; align-items: flex-start; font-size: 34px; font-weight: 600; font-stretch: 110%; letter-spacing: 0.01em }
+.value { font-size: 92px; line-height: 0.76; font-weight: 800; font-stretch: 75% }
+.value small { margin-left: 10px; font-size: 34px; font-weight: 600; font-stretch: 100%; opacity: 0.75 }
+
+/* What does not fit has to stick out at the bottom, where the script can measure it. */
+.main { display: flex; flex: 1; flex-direction: column; min-height: 0; padding-top: 40px }
+.figure { margin: auto 0; font-weight: 800; font-stretch: 62%; line-height: 0.8; letter-spacing: -0.03em; white-space: nowrap; font-size: 480px; color: var(--accent) }
+h1 { font-weight: 750; font-stretch: 88%; line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance; font-size: 84px }
+.cover h1 { font-size: 150px; font-stretch: 75%; font-weight: 800; line-height: 0.94; margin: auto 0 }
+.plain h1 { font-size: 124px; font-stretch: 75%; font-weight: 800; line-height: 0.96; margin: auto 0 0; color: var(--accent) }
+p { margin-top: 28px; font-size: 44px; line-height: 1.28; font-weight: 450; text-wrap: pretty }
+.foot { margin-top: 44px; font-size: 28px; font-weight: 500; opacity: 0.8 }
+
+/* The postmark stands under the opening and runs over the edge, as it does in the post office. */
+.postmark { flex: none; align-self: flex-end; width: 560px; margin: 24px -76px -14px 0; transform: rotate(-8deg); opacity: 0.85 }
+.postmark text { font-family: Archivo; font-weight: 700; fill: currentColor }
+.postmark circle, .postmark .wave { fill: none; stroke: currentColor }

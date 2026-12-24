@@ -1,0 +1,90 @@
+
+.opening { max-width: 46rem; margin-top: 24px }
+.opening h1 { font-size: clamp(2.6rem, 9vw, 5.2rem); line-height: 0.95 }
+.opening p { margin-top: 18px; font-size: 1.1875rem }
+.lead { max-width: 44rem }
+.lead + .lead { margin-top: 12px }
+.small { font-size: 0.9375rem }
+section { margin-top: 72px }
+#try { margin-top: 36px }
+#try > .small { max-width: 44rem; margin-top: 14px }
+footer { padding-block: 24px 48px }
+
+fieldset { min-width: 0; margin: 0 0 18px; padding: 0; border: 0 }
+legend { margin-bottom: 8px; padding: 0; font-weight: 700 }
+.chips { display: flex; flex-wrap: wrap; gap: 8px }
+.chips label { position: relative; display: block }
+.chips input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer }
+.chips span { display: block; padding: 8px 14px; border: 1px solid var(--ink); border-radius: 4px; font-size: 0.9375rem; font-weight: 600 }
+.chips input:checked + span { background: var(--ink); color: var(--card) }
+.chips input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 2px }
+#about { margin-top: 10px }
+
+/* A conversation between the program on the left and the network on the right. */
+.ways { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start }
+.ways .card + .card { margin-top: 0 }
+.ways h2 { margin-bottom: 4px }
+.ends { display: grid; grid-template-columns: 4.4rem 1fr 1fr 60px; margin-top: 18px; font-size: 0.875rem; font-weight: 700 }
+.ends span:nth-child(3) { text-align: right }
+.line { margin: 0; padding: 0; list-style: none; font-size: 0.9375rem; line-height: 1.35 }
+.line li { display: grid; grid-template-columns: 4.4rem 1fr 60px; animation: come 0.25s both; animation-delay: calc(var(--n) * 90ms) }
+.line time { padding-top: 7px; color: var(--soft); font-size: 0.8125rem; font-variant-numeric: tabular-nums }
+.between { padding: 7px 0; border: solid var(--soft); border-width: 0 2px }
+.between .note { padding: 0 12px }
+.between .mark { margin-right: 6px }
+.arrow { position: relative; padding: 0 14px 5px; border-bottom: 2px solid }
+.arrow::after { content: ""; position: absolute; right: 1px; bottom: -6px; width: 8px; height: 8px; border: solid; border-width: 2px 2px 0 0; rotate: 45deg }
+.arrow.back { margin-top: 5px; text-align: right }
+.arrow.back::after { right: auto; left: 1px; rotate: -135deg }
+.arrow.lost { width: 62%; border-bottom-style: dashed; color: var(--bad); white-space: nowrap }
+.arrow.back.lost { margin-left: auto }
+.arrow.lost::after { content: "×"; right: -7px; bottom: -14px; width: auto; height: auto; border: 0; font-size: 1.5rem; line-height: 1; rotate: none }
+.arrow.back.lost::after { right: auto; left: -7px }
+.arrow.late { margin-left: 30%; border-bottom-style: dashed }
+.event { padding: 0 12px; font-weight: 700 }
+.dies .event { color: var(--bad) }
+.stamp { width: 44px; margin: 2px 0 0 12px }
+@keyframes come { from { opacity: 0 } }
+
+.result { display: grid; grid-template-columns: auto 1fr; gap: 16px 20px; align-items: center; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line) }
+.seen { display: flex; gap: 6px; min-height: 120px }
+.seen img { width: 96px; height: 120px }
+.nothing { display: grid; place-items: center; width: 96px; border: 2px dashed var(--soft); color: var(--soft); font-size: 0.875rem }
+.verdict { font-size: 1.25rem; font-weight: 750; line-height: 1.25 }
+.verdict.good { color: var(--good) }
+.verdict.bad { color: var(--bad) }
+.result + .soft { margin-top: 18px }
+.counts { display: flex; flex-wrap: wrap; gap: 10px 26px; margin: 6px 0 0 }
+.counts div { display: flex; flex-direction: column-reverse }
+.counts dt { color: var(--soft); font-size: 0.875rem }
+.counts dd { margin: 0; font-size: 1.75rem; font-weight: 800; font-stretch: 80%; line-height: 1.1 }
+.counts .bad dd { color: var(--bad) }
+
+.album { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-top: 22px }
+.album button { padding: 0; border: 0; opacity: 0.55; transition: opacity 0.15s, translate 0.15s }
+.album button:hover, .album button[aria-pressed=true] { opacity: 1 }
+.album button[aria-pressed=true] { translate: 0 -6px }
+.album img { display: block; width: 100%; height: auto }
+.open { margin-top: 14px }
+.open .strip { margin-bottom: 22px }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 40px }
+.post { white-space: pre-wrap; font-size: 1.0625rem }
+.proof p { margin-top: 10px; padding-left: 14px; border-left: 3px solid var(--line); color: var(--soft); font-size: 0.9375rem }
+.proof mark { background: none; color: var(--ink); font-weight: 750 }
+
+@media (max-width: 860px) {
+  .ways, .columns { grid-template-columns: 1fr }
+  .album { grid-template-columns: repeat(3, 1fr) }
+}
+@media (max-width: 480px) {
+  .card { padding: 16px 14px }
+  .chips span { padding: 6px 10px }
+  .result { grid-template-columns: 1fr }
+  .ends { grid-template-columns: 3.7rem 1fr 1fr 48px }
+  .line li { grid-template-columns: 3.7rem 1fr 48px }
+  .stamp { width: 38px; margin-left: 8px }
+}
+@media (prefers-reduced-motion: reduce) {
+  .line li { animation: none }
+  .album button { transition: none }
+}

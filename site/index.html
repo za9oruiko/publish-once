@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>publish-once: did the post go out?</title>
+  <meta name="description" content="A publisher for social media that checks whether a post is up before it sends it again, and speaks up when one is missing. Break it yourself.">
+  <meta property="og:title" content="Did the post go out?">
+  <meta property="og:description" content="What happens when a network takes a post and its answer gets lost? Break it yourself.">
+  <meta property="og:image" content="https://za9oruiko.github.io/publish-once/preview.png">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <span class="brand"><img src="icon.svg" alt="">publish-once</span>
+      <a href="https://github.com/za9oruiko/publish-once">Code on GitHub</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="opening">
+      <h1>Did the post go out?</h1>
+      <p>A language model writes, a person approves, and at nine and at six a post goes out. Nobody sits there and watches. So what happens when the network takes a post, and its answer gets lost on the way back?</p>
+    </div>
+
+    <section id="try" aria-label="Try it">
+      <fieldset>
+        <legend>What goes wrong</legend>
+        <div class="chips" id="troubles"></div>
+      </fieldset>
+      <fieldset>
+        <legend>The network</legend>
+        <div class="chips" id="networks"></div>
+        <p id="about" class="soft"></p>
+      </fieldset>
+      <div class="ways">
+        <article class="card" id="usual">
+          <h2>Try three times</h2>
+          <p class="soft">What a retry setting does.</p>
+        </article>
+        <article class="card" id="careful">
+          <h2>publish-once</h2>
+          <p class="soft">Writes down what it is about to do. When in doubt, it looks first.</p>
+        </article>
+      </div>
+      <p class="soft small">Nothing here is drawn by hand. Both ways are recorded from the real code, which runs against networks that go wrong on purpose. If a post of publish-once is not up in the end, the program says so: it asks a person, or it has given up after three hours and raises an alarm. On GoToSocial a second post is still possible: if a request arrives more than five minutes late, or if the program freezes that long in the middle of it while a second one carries on.</p>
+    </section>
+
+    <section id="posts">
+      <h2>The posts are checked too</h2>
+      <p class="lead">Claude Haiku 5.5 wrote these from news of Eurostat and the European Commission. Code compares the figures with the source and sends the text back if one is rounded, calculated or made up. It does not see a wrong word next to a right figure. That is why a person reads every post.</p>
+      <div class="album"></div>
+      <div class="card open"></div>
+    </section>
+
+    <section id="why">
+      <h2>Why I built it</h2>
+      <p class="lead">My first version runs in n8n and has posted on LinkedIn since July 2026, one post in the morning and one in the evening. Once it skipped thirteen mornings in a row, because LinkedIn had switched off a version of its API. The evening posts still went out, so it took two weeks to notice.</p>
+      <p class="lead">A program that only reports errors keeps quiet on the day it does nothing. publish-once compares what should be there with what is there, and speaks up a quarter of an hour later.</p>
+    </section>
+  </main>
+  <footer class="wrap soft small">
+    <p>The six posts were written by a language model from texts of <a href="https://ec.europa.eu/eurostat">Eurostat</a> and the <a href="https://digital-strategy.ec.europa.eu">European Commission</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), which were shortened and reworded. Neither is responsible for them.</p>
+  </footer>
+</body>
+</html>
