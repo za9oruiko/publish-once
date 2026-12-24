@@ -21,6 +21,8 @@ services:
       DB_USER: postgres
       DB_NAME: mastodon
       REDIS_HOST: redis
+      # example.org says that it takes no mail. Mastodon does not look up the domains on this list.
+      EMAIL_DOMAIN_ALLOWLIST: example.org
     depends_on:
       db: {condition: service_healthy}
       redis: {condition: service_healthy}
