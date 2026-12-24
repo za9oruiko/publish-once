@@ -26,7 +26,7 @@ My first version runs in n8n and has put about 300 posts on LinkedIn since July 
 ```mermaid
 %%{init: {"flowchart": {"rankSpacing": 25}}}%%
 flowchart TB
-    P[Person approves] --> N[Write down: about to send] --> S[Send]
+    N[Write down: about to send] --> S[Send]
     S -->|clear answer| L[Post is up]
     S -->|no answer| K([Is it there?])
     K -->|yes| L
